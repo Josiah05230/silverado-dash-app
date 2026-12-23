@@ -1,10 +1,10 @@
 {
- "versionCode": 46,
- "versionName": "1.2.41",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.41/SilveradoDash-1.2.41.apk",
- "sha256": "44bb534d6068db0de38924b743db971e6f946e38c4027fc03ead4e775cf4e35b",
- "notes": "Fixes the crash in 1.2.40.",
- "adapterVersion": 2026122305,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.41/libscp-2026122305.scpu",
- "adapterSha256": "41f20f21b11ffad185a9141762cb1ce36efe0cae2daa0d310be64bd550724ee1"
+ "versionCode": 47,
+ "versionName": "1.2.42",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.42/SilveradoDash-1.2.42.apk",
+ "sha256": "9358305ecdaf01f35a57f7e4cb8b7fc8369362461584b205cec2084c60ad8abf",
+ "notes": "30 fps passthrough (needs the adapter update this app offers): the phone encodes the video, the adapter only forwards it. Falls back to normal video by itself. Status screen shows which is in use and fps. Fixes 1.2.41 sending video the adapter ignored.",
+ "adapterVersion": 2026122306,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.42/libscp-2026122306.scpu",
+ "adapterSha256": "0534f467eb5c46ce8dba1cdb890d61f31412b55e2aaecebaade7d47e324d046e"
 }
