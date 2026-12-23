@@ -1,10 +1,10 @@
 {
- "versionCode": 41,
- "versionName": "1.2.36",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.36/SilveradoDash-1.2.36.apk",
- "sha256": "6ac35c8f83ebf586ac30426bd2f71f4cb5045b0384ea110f4202bfc779f51adb",
- "notes": "Incoming calls and texts now show on the truck screen with Accept/Decline, read aloud, and voice commands; answered calls route to the truck's Bluetooth hands-free.",
- "adapterVersion": 2026122304,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.36/libscp-2026122304.scpu",
- "adapterSha256": "155eca08966841b451e956d7f377adc7e560d3fae43700a2c3af53ad8e07c8ca"
+ "versionCode": 42,
+ "versionName": "1.2.37",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.37/SilveradoDash-1.2.37.apk",
+ "sha256": "1b818742a791bf184fbaebb18540fde21be945a57935da60b549806f9a56ec55",
+ "notes": "Replaced the Drive folder picker with a real Google Drive integration: Drive never actually supported the old SAF picker, so trip logs now upload via a direct Drive API connection (one-time OAuth sign-in, no secrets in the app/repo). Local storage/other-app folder upload still works as before.",
+ "adapterVersion": 2026122305,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.37/libscp-2026122305.scpu",
+ "adapterSha256": "41f20f21b11ffad185a9141762cb1ce36efe0cae2daa0d310be64bd550724ee1"
 }
