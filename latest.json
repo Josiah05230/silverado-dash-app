@@ -1,10 +1,10 @@
 {
- "versionCode": 39,
- "versionName": "1.2.34",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.34/SilveradoDash-1.2.34.apk",
- "sha256": "693964a683efe2150dc2c458f978a9c1580ba276dcdebe45d474285da0c011de",
- "notes": "Drive logs upload themselves to a folder you pick once (Drive or local storage) - no tapping needed after setup.",
+ "versionCode": 40,
+ "versionName": "1.2.35",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.35/SilveradoDash-1.2.35.apk",
+ "sha256": "eb01ee012c686477e0bdbe6e7015341df638f17fdaeecaf2878adf43071072f6",
+ "notes": "Vehicle data from TruckLogger (if installed and set up) now folds into trip log uploads and shows on a phone card.",
  "adapterVersion": 2026122304,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.34/libscp-2026122304.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.35/libscp-2026122304.scpu",
  "adapterSha256": "155eca08966841b451e956d7f377adc7e560d3fae43700a2c3af53ad8e07c8ca"
 }
