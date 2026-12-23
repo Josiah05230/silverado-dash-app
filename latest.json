@@ -1,10 +1,10 @@
 {
- "versionCode": 34,
- "versionName": "1.2.29",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.29/SilveradoDash-1.2.29.apk",
- "sha256": "a81ad265e6a1f621e2ac6c716f4fbf93de79564a8f98c02a8d35409ed87b729c",
- "notes": "Adapter updates now download and send themselves; you just confirm the restart.",
+ "versionCode": 35,
+ "versionName": "1.2.30",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.30/SilveradoDash-1.2.30.apk",
+ "sha256": "56bd083cc25866c20fee9cabf7bebf52dae7295e1023194d3b59dd9c4b81b7d8",
+ "notes": "Fixed auto-connect (save the truck WiFi as a real network, one tap) and a safety-revert status that showed as unknown mode 129.",
  "adapterVersion": 2026122303,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.29/libscp-2026122303.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.30/libscp-2026122303.scpu",
  "adapterSha256": "aa275268d69cadd9fee43c73e0d4440488518fac0ce9a62260e2f2986f0d561d"
 }
