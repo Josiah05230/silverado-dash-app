@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silverado Dash</title>
+<style>
+  body{background:#05070a;color:#e8eef5;font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.5}
+  a.btn{display:inline-block;background:#ff8c1a;color:#111;font-weight:600;padding:10px 18px;border-radius:8px;text-decoration:none;margin-top:12px}
+  code{background:#141a22;padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<h1>Silverado Dash</h1>
+<p>Custom Android Auto-style dashboard for a 2016 Silverado, driven over WiFi to a CarPlay adapter's own screen.
+The app checks this page for updates automatically; this link is also where to grab the APK the first time.</p>
+<p id="dl">No release published yet.</p>
+<script>
+fetch('latest.json').then(r => r.json()).then(j => {
+  document.getElementById('dl').innerHTML =
+    'Latest: <b>' + j.versionName + '</b><br>' + (j.notes || '') +
+    '<br><a class="btn" href="' + j.url + '">Download APK</a>';
+}).catch(() => {});
+</script>
+</body>
+</html>
