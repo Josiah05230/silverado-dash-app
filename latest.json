@@ -1,10 +1,10 @@
 {
- "versionCode": 50,
- "versionName": "1.2.45",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.45/SilveradoDash-1.2.45.apk",
- "sha256": "05027227a37332fb40b086fc3221c9ad497c480938a720f77cf5ffe6b32e515e",
- "notes": "New look: black, grey and chrome with a little red, simpler screens, all six readings fit on Drive. Update the adapter to 2026122309 for the new waiting screen (seconds shown in the first minute).",
+ "versionCode": 51,
+ "versionName": "1.2.46",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.46/SilveradoDash-1.2.46.apk",
+ "sha256": "a030ad71794e2e8a38afe1ac96dfa040506a086221f0ba6a730544ba7dea9fab",
+ "notes": "Media screen: bigger art and buttons, shuffle/repeat/like when Spotify allows it, live time bar, queue, Open in Spotify (uses Mirror). Fixes a crash when the playing app changed.",
  "adapterVersion": 2026122309,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.45/libscp-2026122309.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.46/libscp-2026122309.scpu",
  "adapterSha256": "318b26537a84f69ee51044d76ada26ecba5314d1ced49639731dc0ba28b5a5b2"
 }
