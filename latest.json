@@ -1,10 +1,10 @@
 {
- "versionCode": 59,
- "versionName": "1.2.54",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.54/SilveradoDash-1.2.54.apk",
- "sha256": "7762da65bc82ac4d4020ea5518aca75e68b7c26c279e84b7ee2fcbc932636c0a",
- "notes": "Diagnostic widgets: add them from the widget list (Diagnostics). Truck and phone frame rates, encode time, ping, signal, dropped frames, last tap, last error and more. Adapter health values show -- until the adapter reports them.",
+ "versionCode": 60,
+ "versionName": "1.2.55",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.55/SilveradoDash-1.2.55.apk",
+ "sha256": "314d1670db64c960ed1c9315121679dddaeec2743d3c24b1b6932fa7a08756ec",
+ "notes": "Hands-free: wakes and connects by itself, keeps live video on, updates itself. One last tap to install this one, then open the app once and finish Setup.",
  "adapterVersion": 2026122310,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.54/libscp-2026122310.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.55/libscp-2026122310.scpu",
  "adapterSha256": "89e08680e37ca922a7fc6ada0d5b8f5021315f71cbb797780ad985322cbb35de"
 }
