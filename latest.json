@@ -1,10 +1,10 @@
 {
- "versionCode": 49,
- "versionName": "1.2.44",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.44/SilveradoDash-1.2.44.apk",
- "sha256": "fc8e6bbac582a64e83716c8f8b3f03b2a33fbca321ce40bc969c69a2566de5be",
- "notes": "Adapter screen (update the adapter to 2026122308): day, dusk and night looks, flying birds so you can see if it is frozen, time since the truck started, title is now Silverado Dash, repeated info removed. The app tells the adapter the time and sunrise/sunset.",
- "adapterVersion": 2026122308,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.44/libscp-2026122308.scpu",
- "adapterSha256": "2ea394fad42cb86ac9e202e6b0d37b7295ccfa499dcea33fefac959c29f8ef0e"
+ "versionCode": 50,
+ "versionName": "1.2.45",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.45/SilveradoDash-1.2.45.apk",
+ "sha256": "05027227a37332fb40b086fc3221c9ad497c480938a720f77cf5ffe6b32e515e",
+ "notes": "New look: black, grey and chrome with a little red, simpler screens, all six readings fit on Drive. Update the adapter to 2026122309 for the new waiting screen (seconds shown in the first minute).",
+ "adapterVersion": 2026122309,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.45/libscp-2026122309.scpu",
+ "adapterSha256": "318b26537a84f69ee51044d76ada26ecba5314d1ced49639731dc0ba28b5a5b2"
 }
