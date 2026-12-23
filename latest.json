@@ -1,7 +1,7 @@
 {
- "versionCode": 30,
- "versionName": "1.2.25",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.25/SilveradoDash-1.2.25.apk",
- "sha256": "0bc139c4bf66259a69545a0039ecfdcafbc9f8d607e6fbbd3f6f98608d8592c8",
- "notes": "Include the adapter's own diagnostic log (site_ok, encoder timing, frame layout, input) in Share logs and on-screen, so a problem in the truck can be diagnosed from the phone alone, no PC needed."
+ "versionCode": 32,
+ "versionName": "1.2.27",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.27/SilveradoDash-1.2.27.apk",
+ "sha256": "2103ef2393c02f0f7050eb7d826d45c7e3eff68cdc890140301febaa444695bf",
+ "notes": "Observe/raw mode is now switchable right from the app over WiFi, no PC needed - with a big emergency 'Revert to safe mode' button, and an automatic fallback on the adapter itself if live mode ever looks wrong. Also fixed a bug that broke the toggle buttons entirely."
 }
