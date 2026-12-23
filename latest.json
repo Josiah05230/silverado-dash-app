@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "1.2.24",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.24/SilveradoDash-1.2.24.apk",
- "sha256": "a3f01d22767bf24ff4edf82ca22ef3baefa0fd16dac0994aac32d07590729386",
- "notes": "Add a crash/OOM-kill watchdog: a periodic background check now restarts the adapter link if the app's process dies mid-drive, instead of waiting for the owner to notice and relaunch manually."
+ "versionCode": 30,
+ "versionName": "1.2.25",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.25/SilveradoDash-1.2.25.apk",
+ "sha256": "0bc139c4bf66259a69545a0039ecfdcafbc9f8d607e6fbbd3f6f98608d8592c8",
+ "notes": "Include the adapter's own diagnostic log (site_ok, encoder timing, frame layout, input) in Share logs and on-screen, so a problem in the truck can be diagnosed from the phone alone, no PC needed."
 }
