@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "1.1.1",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.1.1/SilveradoDash-1.1.1.apk",
- "sha256": "19a8977c75aaccbee5016e63683c80f41208af17be4486a48bae64c75118c2b5",
- "notes": "fix crash on launch (wrong foreground service type)"
+ "versionCode": 5,
+ "versionName": "1.2.0",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.0/SilveradoDash-1.2.0.apk",
+ "sha256": "9f83983aa93c48cc18e019138c3121b91d756d8c26cef88b0a15e121285371e1",
+ "notes": "add standalone dashboard preview, WiFi/mirror diagnostics, log viewer"
 }
