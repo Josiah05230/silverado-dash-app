@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "1.2.21",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.21/SilveradoDash-1.2.21.apk",
- "sha256": "a2669dbf7d2708ee7d94970f0c8bbe534b3b8580f90be48b081c30011bf94b67",
- "notes": "Boot-recovery (auto-restart after a phone reboot), battery-optimization exemption moved into first-run setup, two memory leak fixes (nav map, truck model view), and a full OTA update safety audit."
+ "versionCode": 27,
+ "versionName": "1.2.22",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.22/SilveradoDash-1.2.22.apk",
+ "sha256": "6650d56edb97e3e62119dee525b8d2bacdb4bc364f83015989faf0d7a6f6bf13",
+ "notes": "Critical fix: mirror-mode touch passthrough now correctly maps truck-screen coordinates back to the phone's own screen (previously untransformed, so taps landed in the wrong spot)."
 }
