@@ -1,10 +1,10 @@
 {
- "versionCode": 45,
- "versionName": "1.2.40",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.40/SilveradoDash-1.2.40.apk",
- "sha256": "f1b47f365d2591b57ddb3df7c7632ca430bd2cb6d03e905e7550cfc2bb3bb4e5",
- "notes": "Fixed content/buttons drawing under the status bar, the bottom bar disappearing on Media/Shortcuts, and the Drive page getting cut off with no scroll. Accel/bump/altitude readings are properly filtered now (real signal processing, not just rounding). Mirror mode's overlay button auto-hides, Netflix/DRM shows a clear message instead of staying black, and there's a Back to Dashboard button on the notification while mirroring.",
+ "versionCode": 46,
+ "versionName": "1.2.41",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.41/SilveradoDash-1.2.41.apk",
+ "sha256": "44bb534d6068db0de38924b743db971e6f946e38c4027fc03ead4e775cf4e35b",
+ "notes": "Fixes the crash in 1.2.40.",
  "adapterVersion": 2026122305,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.40/libscp-2026122305.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.41/libscp-2026122305.scpu",
  "adapterSha256": "41f20f21b11ffad185a9141762cb1ce36efe0cae2daa0d310be64bd550724ee1"
 }
