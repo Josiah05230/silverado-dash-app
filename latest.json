@@ -1,10 +1,10 @@
 {
- "versionCode": 58,
- "versionName": "1.2.53",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.53/SilveradoDash-1.2.53.apk",
- "sha256": "445832f36561d2cb971087b3d221530fe50644a1038d42c1292ddfff3edade61",
- "notes": "The adapter no longer drops the picture when it is busy.",
+ "versionCode": 59,
+ "versionName": "1.2.54",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.54/SilveradoDash-1.2.54.apk",
+ "sha256": "7762da65bc82ac4d4020ea5518aca75e68b7c26c279e84b7ee2fcbc932636c0a",
+ "notes": "Diagnostic widgets: add them from the widget list (Diagnostics). Truck and phone frame rates, encode time, ping, signal, dropped frames, last tap, last error and more. Adapter health values show -- until the adapter reports them.",
  "adapterVersion": 2026122310,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.53/libscp-2026122310.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.54/libscp-2026122310.scpu",
  "adapterSha256": "89e08680e37ca922a7fc6ada0d5b8f5021315f71cbb797780ad985322cbb35de"
 }
