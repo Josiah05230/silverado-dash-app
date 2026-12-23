@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "1.2.27",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.27/SilveradoDash-1.2.27.apk",
- "sha256": "2103ef2393c02f0f7050eb7d826d45c7e3eff68cdc890140301febaa444695bf",
- "notes": "Observe/raw mode is now switchable right from the app over WiFi, no PC needed - with a big emergency 'Revert to safe mode' button, and an automatic fallback on the adapter itself if live mode ever looks wrong. Also fixed a bug that broke the toggle buttons entirely."
+ "versionCode": 33,
+ "versionName": "1.2.28",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.28/SilveradoDash-1.2.28.apk",
+ "sha256": "7a7af7692373acaf3cf3212603118afcc7a2d2e59e066946caf97eeb9984ba24",
+ "notes": "Added the ability to push adapter firmware updates straight from the phone over WiFi, with a confirm step before any reboot - the PC/adb should no longer be needed for future adapter updates."
 }
