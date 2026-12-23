@@ -1,7 +1,10 @@
 {
- "versionCode": 33,
- "versionName": "1.2.28",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.28/SilveradoDash-1.2.28.apk",
- "sha256": "7a7af7692373acaf3cf3212603118afcc7a2d2e59e066946caf97eeb9984ba24",
- "notes": "Added the ability to push adapter firmware updates straight from the phone over WiFi, with a confirm step before any reboot - the PC/adb should no longer be needed for future adapter updates."
+ "versionCode": 34,
+ "versionName": "1.2.29",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.29/SilveradoDash-1.2.29.apk",
+ "sha256": "a81ad265e6a1f621e2ac6c716f4fbf93de79564a8f98c02a8d35409ed87b729c",
+ "notes": "Adapter updates now download and send themselves; you just confirm the restart.",
+ "adapterVersion": 2026122303,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.29/libscp-2026122303.scpu",
+ "adapterSha256": "aa275268d69cadd9fee43c73e0d4440488518fac0ce9a62260e2f2986f0d561d"
 }
