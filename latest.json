@@ -1,10 +1,10 @@
 {
- "versionCode": 55,
- "versionName": "1.2.50",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.50/SilveradoDash-1.2.50.apk",
- "sha256": "bdf247c7fcaa8d415c03303c3f2816878831b6fa5d232d9da870b8b94fbc2bd4",
- "notes": "After one tap on Connect to truck now, the app joins the truck WiFi by itself. It can wake when the truck's Bluetooth connects.",
+ "versionCode": 56,
+ "versionName": "1.2.51",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.51/SilveradoDash-1.2.51.apk",
+ "sha256": "c4ab8ed882e0251d5cc0c5e864a6c950aab61f11132b1cb056b29952bff526b5",
+ "notes": "Tapping speed, altitude, accel, bump or battery on the truck screen no longer closes the app.",
  "adapterVersion": 2026122309,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.50/libscp-2026122309.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.51/libscp-2026122309.scpu",
  "adapterSha256": "318b26537a84f69ee51044d76ada26ecba5314d1ced49639731dc0ba28b5a5b2"
 }
