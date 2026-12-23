@@ -1,10 +1,10 @@
 {
- "versionCode": 56,
- "versionName": "1.2.51",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.51/SilveradoDash-1.2.51.apk",
- "sha256": "c4ab8ed882e0251d5cc0c5e864a6c950aab61f11132b1cb056b29952bff526b5",
- "notes": "Tapping speed, altitude, accel, bump or battery on the truck screen no longer closes the app.",
+ "versionCode": 57,
+ "versionName": "1.2.52",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.52/SilveradoDash-1.2.52.apk",
+ "sha256": "830c3e3e007222bc9d3a1d3815299c8f97e1da107d8c9b2bc64d07d09c4f7fc4",
+ "notes": "Home and Shortcuts are now your own layouts: hold to edit (or Customize in the app), add, drag, resize, remove, undo and reset. More widgets and real images.",
  "adapterVersion": 2026122309,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.51/libscp-2026122309.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.52/libscp-2026122309.scpu",
  "adapterSha256": "318b26537a84f69ee51044d76ada26ecba5314d1ced49639731dc0ba28b5a5b2"
 }
