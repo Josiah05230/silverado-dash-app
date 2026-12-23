@@ -1,10 +1,10 @@
 {
- "versionCode": 43,
- "versionName": "1.2.38",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.38/SilveradoDash-1.2.38.apk",
- "sha256": "016fc9f1f8ea5364ad0c95f31b067b67535dcc9c618461bf2291163d3066030f",
- "notes": "Fixed four real UI bugs found while auditing the phone and truck screens: a status message that was permanently invisible on the Shortcuts screen, a navigation map clipped at the bottom, two truck-screen info cards that looked tappable but did nothing, and a permissions screen that could overflow smaller phones with no way to scroll to Continue. Also researched picture messages (MMS/RCS): Android restricts MMS delivery to the default SMS app and RCS has no third-party API at all, documented rather than built around.",
+ "versionCode": 44,
+ "versionName": "1.2.39",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.39/SilveradoDash-1.2.39.apk",
+ "sha256": "347699b206501c80d73819531b0bff13dc6e566150a6437e5a225e26791e7f9b",
+ "notes": "Picture messages (MMS/RCS) in the incoming-text popup, read from the messaging app's own notification or content://mms as a fallback. Trip logs now upload to GrainWave automatically with zero setup (replaces the Google Drive option).",
  "adapterVersion": 2026122305,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.38/libscp-2026122305.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.39/libscp-2026122305.scpu",
  "adapterSha256": "41f20f21b11ffad185a9141762cb1ce36efe0cae2daa0d310be64bd550724ee1"
 }
