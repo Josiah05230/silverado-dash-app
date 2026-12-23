@@ -1,7 +1,7 @@
 {
- "versionCode": 2,
- "versionName": "1.1.0",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.1.0/SilveradoDash-1.1.0.apk",
- "sha256": "a93746a32e3210e546db24abaa4ed8d475754a171b4c332cc581e6c1d7bf0ecc",
- "notes": "fix popup loop and permission screen, add invisible mode and app mirroring"
+ "versionCode": 3,
+ "versionName": "1.1.1",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.1.1/SilveradoDash-1.1.1.apk",
+ "sha256": "19a8977c75aaccbee5016e63683c80f41208af17be4486a48bae64c75118c2b5",
+ "notes": "fix crash on launch (wrong foreground service type)"
 }
