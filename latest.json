@@ -1,10 +1,10 @@
 {
- "versionCode": 35,
- "versionName": "1.2.30",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.30/SilveradoDash-1.2.30.apk",
- "sha256": "56bd083cc25866c20fee9cabf7bebf52dae7295e1023194d3b59dd9c4b81b7d8",
- "notes": "Fixed auto-connect (save the truck WiFi as a real network, one tap) and a safety-revert status that showed as unknown mode 129.",
- "adapterVersion": 2026122303,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.30/libscp-2026122303.scpu",
- "adapterSha256": "aa275268d69cadd9fee43c73e0d4440488518fac0ce9a62260e2f2986f0d561d"
+ "versionCode": 38,
+ "versionName": "1.2.33",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.33/SilveradoDash-1.2.33.apk",
+ "sha256": "cb6643f227f217f48352b87edb1bd1c3c309240274364e99b3750d2691e75254",
+ "notes": "No more constant notification (drops when the truck's out of range, comes back on its own). Do Not Disturb shortcut now actually works. Live mode engages itself on connect and respects the adapter's own safety revert.",
+ "adapterVersion": 2026122304,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.33/libscp-2026122304.scpu",
+ "adapterSha256": "155eca08966841b451e956d7f377adc7e560d3fae43700a2c3af53ad8e07c8ca"
 }
