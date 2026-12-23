@@ -1,10 +1,10 @@
 {
- "versionCode": 40,
- "versionName": "1.2.35",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.35/SilveradoDash-1.2.35.apk",
- "sha256": "eb01ee012c686477e0bdbe6e7015341df638f17fdaeecaf2878adf43071072f6",
- "notes": "Vehicle data from TruckLogger (if installed and set up) now folds into trip log uploads and shows on a phone card.",
+ "versionCode": 41,
+ "versionName": "1.2.36",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.36/SilveradoDash-1.2.36.apk",
+ "sha256": "6ac35c8f83ebf586ac30426bd2f71f4cb5045b0384ea110f4202bfc779f51adb",
+ "notes": "Incoming calls and texts now show on the truck screen with Accept/Decline, read aloud, and voice commands; answered calls route to the truck's Bluetooth hands-free.",
  "adapterVersion": 2026122304,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.35/libscp-2026122304.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.36/libscp-2026122304.scpu",
  "adapterSha256": "155eca08966841b451e956d7f377adc7e560d3fae43700a2c3af53ad8e07c8ca"
 }
