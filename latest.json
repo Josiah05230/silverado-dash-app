@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.2.0",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.0/SilveradoDash-1.2.0.apk",
- "sha256": "9f83983aa93c48cc18e019138c3121b91d756d8c26cef88b0a15e121285371e1",
- "notes": "add standalone dashboard preview, WiFi/mirror diagnostics, log viewer"
+ "versionCode": 6,
+ "versionName": "1.2.1",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.1/SilveradoDash-1.2.1.apk",
+ "sha256": "16ae20d464d64c6561f2d8fd80242f40d5b90a46088c4b74392782b02332c705",
+ "notes": "fix portrait dashboard preview, bundle Three.js for offline 3D truck view"
 }
