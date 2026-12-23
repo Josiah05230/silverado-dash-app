@@ -1,10 +1,10 @@
 {
- "versionCode": 57,
- "versionName": "1.2.52",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.52/SilveradoDash-1.2.52.apk",
- "sha256": "830c3e3e007222bc9d3a1d3815299c8f97e1da107d8c9b2bc64d07d09c4f7fc4",
- "notes": "Home and Shortcuts are now your own layouts: hold to edit (or Customize in the app), add, drag, resize, remove, undo and reset. More widgets and real images.",
- "adapterVersion": 2026122309,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.52/libscp-2026122309.scpu",
- "adapterSha256": "318b26537a84f69ee51044d76ada26ecba5314d1ced49639731dc0ba28b5a5b2"
+ "versionCode": 58,
+ "versionName": "1.2.53",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.53/SilveradoDash-1.2.53.apk",
+ "sha256": "445832f36561d2cb971087b3d221530fe50644a1038d42c1292ddfff3edade61",
+ "notes": "The adapter no longer drops the picture when it is busy.",
+ "adapterVersion": 2026122310,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.53/libscp-2026122310.scpu",
+ "adapterSha256": "89e08680e37ca922a7fc6ada0d5b8f5021315f71cbb797780ad985322cbb35de"
 }
