@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.2.2",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.2/SilveradoDash-1.2.2.apk",
- "sha256": "66abbfcc7b24ea439658d3ed7db1cf97049cd97815682cb40e51a7b482c25ff6",
- "notes": "fix wedged install state, show update status, add install diagnostics"
+ "versionCode": 22,
+ "versionName": "1.2.17",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.17/SilveradoDash-1.2.17.apk",
+ "sha256": "277897843cc109c003091bc4692e4ac17535e29f7843857a0dcfe5a4451fde22",
+ "notes": "WiFi connection to the adapter fully fixed (passphrase, no-internet network eviction, suggestion SSID matching, service startup timing), thermal throttling, streaming stress-test diagnostics, persistent crash log, several memory leak fixes, and other overnight reliability work."
 }
