@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "1.2.23",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.23/SilveradoDash-1.2.23.apk",
- "sha256": "9d5887c9de51f5324bca064e5555a69d49afe9ff36f985ee2e81ed33cd49d03b",
- "notes": "Fix GPS staleness: Speed/Heading/Altitude could freeze at their last value forever (signal loss in a tunnel/garage, or a revoked location permission) and keep displaying it as live. Now shows an honest no-signal indicator instead. Also filters low-speed GPS jitter."
+ "versionCode": 29,
+ "versionName": "1.2.24",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.24/SilveradoDash-1.2.24.apk",
+ "sha256": "a3f01d22767bf24ff4edf82ca22ef3baefa0fd16dac0994aac32d07590729386",
+ "notes": "Add a crash/OOM-kill watchdog: a periodic background check now restarts the adapter link if the app's process dies mid-drive, instead of waiting for the owner to notice and relaunch manually."
 }
