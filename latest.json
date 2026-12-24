@@ -1,10 +1,10 @@
 {
- "versionCode": 74,
- "versionName": "1.2.69",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.69/SilveradoDash-1.2.69.apk",
- "sha256": "eba6d249d0dd87eb221a23a3fcc91f0380c9999512d2e1d775f0600dd6d205e5",
- "notes": "1.2.69: the phone's screen-capture icon now turns off within a few seconds of disconnecting from the adapter.",
+ "versionCode": 75,
+ "versionName": "1.2.70",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.70/SilveradoDash-1.2.70.apk",
+ "sha256": "6cb9d66957b59d45efe86124125b59a4e394ca15a046a187789e8bf7c9172f53",
+ "notes": "After an app update, Touch for mirrored apps turns itself off (Android does this to every app on update). The Permission removed notice now walks you through turning it back on, including Allow restricted settings when the switch is greyed out.",
  "adapterVersion": 2026122426,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.69/libscp-2026122426.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.70/libscp-2026122426.scpu",
  "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
