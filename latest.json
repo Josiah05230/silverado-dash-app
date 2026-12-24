@@ -1,10 +1,10 @@
 {
- "versionCode": 72,
- "versionName": "1.2.67",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.67/SilveradoDash-1.2.67.apk",
- "sha256": "68cd9d4ac903597d8b83afb117a733e36a41c9e9d8149dfdcc3a5dab25b4949d",
- "notes": "1.2.67: audio no longer thrashes (fixes the freezes), app icons now launch on the truck, and the phone's screen-capture icon turns off when you disconnect.",
+ "versionCode": 73,
+ "versionName": "1.2.68",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.68/SilveradoDash-1.2.68.apk",
+ "sha256": "d02b1635e433597f995866abab8e84646a6c149dff5c8c885c6704af8f691b92",
+ "notes": "1.2.68: the map now shows your truck instead of an arrow, the bottom map buttons are bigger, and the Turns panel offers your favorites and recent trips when no route is running.",
  "adapterVersion": 2026122426,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.67/libscp-2026122426.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.68/libscp-2026122426.scpu",
  "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
