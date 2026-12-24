@@ -1,10 +1,10 @@
 {
- "versionCode": 62,
- "versionName": "1.2.57",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.57/SilveradoDash-1.2.57.apk",
- "sha256": "32ee1001368323d2a8473cae8192dd704a308a285c78c022e53a5782e42ee690",
- "notes": "Touch test button, logs share as a full file, wakes itself when you drive (one new Setup tap), honest call audio messages.",
- "adapterVersion": 2026122313,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.57/libscp-2026122313.scpu",
- "adapterSha256": "39da62159940dc8d3578e6cd35fd5b271bb96e94bb62eaab113821858e4bbcf0"
+ "versionCode": 63,
+ "versionName": "1.2.58",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.58/SilveradoDash-1.2.58.apk",
+ "sha256": "f9457c9adf0327a8b5497148a9479837f47b377a49fa86cc853b4fd44f570fe7",
+ "notes": "Taps on the truck screen are sent to your phone (first try).",
+ "adapterVersion": 2026122315,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.58/libscp-2026122315.scpu",
+ "adapterSha256": "4f806b3c4b69311a67fa3c94b6208cde23a80873acb328614113fbbf13d008b0"
 }
