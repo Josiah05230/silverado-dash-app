@@ -1,10 +1,10 @@
 {
- "versionCode": 68,
- "versionName": "1.2.63",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.63/SilveradoDash-1.2.63.apk",
- "sha256": "31a960693786a49db06cccf50209f4abd446c5ec828387d0a575932ebfd5ad36",
- "notes": "1.2.63: fixes the freeze on page navigation - the app no longer drops to the overloaded raw video path when the truck briefly pauses video to change pages. Passthrough stays at 30fps across taps and navigation. Adapter unchanged (2325), APK-only update.",
+ "versionCode": 69,
+ "versionName": "1.2.64",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.64/SilveradoDash-1.2.64.apk",
+ "sha256": "14e6710c2a4d85530a54e72c85ed9325673b5eb45a6755dd45f01afa54641677",
+ "notes": "1.2.64: cold-start connection fix - the app no longer gives up during the adapter's boot-time Wi-Fi flap, so it reconnects on its own without a manual tap.",
  "adapterVersion": 2026122325,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.63/libscp-2026122325.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.64/libscp-2026122325.scpu",
  "adapterSha256": "9bae5abbfc7272b3156b2dcf55b6279f72086d0001c349dcd0b526a8e3f87a74"
 }
