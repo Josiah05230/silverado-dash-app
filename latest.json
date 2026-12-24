@@ -1,10 +1,10 @@
 {
- "versionCode": 60,
- "versionName": "1.2.55",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.55/SilveradoDash-1.2.55.apk",
- "sha256": "314d1670db64c960ed1c9315121679dddaeec2743d3c24b1b6932fa7a08756ec",
- "notes": "Hands-free: wakes and connects by itself, keeps live video on, updates itself. One last tap to install this one, then open the app once and finish Setup.",
- "adapterVersion": 2026122310,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.55/libscp-2026122310.scpu",
- "adapterSha256": "89e08680e37ca922a7fc6ada0d5b8f5021315f71cbb797780ad985322cbb35de"
+ "versionCode": 61,
+ "versionName": "1.2.56",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.56/SilveradoDash-1.2.56.apk",
+ "sha256": "72e85603db94ef9ef5afc6f739ab8ae4c770d6adae8e6f39241cd4a705bbe066",
+ "notes": "Adapter update that keeps taps away from the hidden menu and records why CarPlay ends.",
+ "adapterVersion": 2026122313,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.56/libscp-2026122313.scpu",
+ "adapterSha256": "39da62159940dc8d3578e6cd35fd5b271bb96e94bb62eaab113821858e4bbcf0"
 }
