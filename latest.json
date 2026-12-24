@@ -4,7 +4,7 @@
  "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.58/SilveradoDash-1.2.58.apk",
  "sha256": "f9457c9adf0327a8b5497148a9479837f47b377a49fa86cc853b4fd44f570fe7",
  "notes": "Taps on the truck screen are sent to your phone (first try).",
- "adapterVersion": 2026122315,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.58/libscp-2026122315.scpu",
- "adapterSha256": "4f806b3c4b69311a67fa3c94b6208cde23a80873acb328614113fbbf13d008b0"
+ "adapterVersion": 2026122310,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.55/libscp-2026122310.scpu",
+ "adapterSha256": "89e08680e37ca922a7fc6ada0d5b8f5021315f71cbb797780ad985322cbb35de"
 }
