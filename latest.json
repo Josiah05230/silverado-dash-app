@@ -1,10 +1,10 @@
 {
- "versionCode": 64,
- "versionName": "1.2.59",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.59/SilveradoDash-1.2.59.apk",
- "sha256": "2ac4c0cf0f29632c93d42f80487e8b0b9da29ad70232fab610847113f53f15ed",
- "notes": "Instant-join option for truly-in-pocket connecting, faster adapter Wi-Fi detection, and the truck-touch decode (adapter 2026122317).",
- "adapterVersion": 2026122317,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.59/libscp-2026122317.scpu",
- "adapterSha256": "f526f61a3b6b4de5d7fd5f85ea85258ec408e35aa6790cfa53cbaadd47114051"
+ "versionCode": 65,
+ "versionName": "1.2.60",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.60/SilveradoDash-1.2.60.apk",
+ "sha256": "c161bc4a81015cedf967170be82fafbaf603e699d8c0db78ceb245bbaec16a16",
+ "notes": "New map-first dashboard (slim rail, side panel, multiple pages). The picture never stalls on the truck: it falls back fast to keep feeding video and climbs back to 30fps when healthy. Faster hands-free Wi-Fi join. Adapter 2320: CarPlay crash fix, truck touch (tap, drag, long-press), and reliable over-the-air updates.",
+ "adapterVersion": 2026122320,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.60/libscp-2026122320.scpu",
+ "adapterSha256": "0ea0cc25bd3e91b780696d1735c069fad876644d365d7eb6a9c76748252ef0be"
 }
