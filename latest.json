@@ -1,10 +1,10 @@
 {
- "versionCode": 67,
- "versionName": "1.2.62",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.62/SilveradoDash-1.2.62.apk",
- "sha256": "c1889b1f6e9255583cea6b01e00d112fb0c3336ecaea69107ec88411ef7e5762",
- "notes": "Play phone audio on the truck. Your music/nav voice now streams through the adapter onto the truck's CarPlay audio (the channel the head unit takes over when the dashboard is up, which is why Bluetooth audio went quiet on a drive). On by default; tap 'Allow audio on truck' once to grant recording permission, then it just works. A Sound mode 1/2 button is there if it ever comes through silent, and it turns itself off if the adapter can't do audio. Does not affect video or touch.",
+ "versionCode": 68,
+ "versionName": "1.2.63",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.63/SilveradoDash-1.2.63.apk",
+ "sha256": "31a960693786a49db06cccf50209f4abd446c5ec828387d0a575932ebfd5ad36",
+ "notes": "1.2.63: fixes the freeze on page navigation - the app no longer drops to the overloaded raw video path when the truck briefly pauses video to change pages. Passthrough stays at 30fps across taps and navigation. Adapter unchanged (2325), APK-only update.",
  "adapterVersion": 2026122325,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.62/libscp-2026122325.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.63/libscp-2026122325.scpu",
  "adapterSha256": "9bae5abbfc7272b3156b2dcf55b6279f72086d0001c349dcd0b526a8e3f87a74"
 }
