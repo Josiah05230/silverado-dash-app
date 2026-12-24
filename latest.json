@@ -1,10 +1,10 @@
 {
- "versionCode": 61,
- "versionName": "1.2.56",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.56/SilveradoDash-1.2.56.apk",
- "sha256": "72e85603db94ef9ef5afc6f739ab8ae4c770d6adae8e6f39241cd4a705bbe066",
- "notes": "Adapter update that keeps taps away from the hidden menu and records why CarPlay ends.",
+ "versionCode": 62,
+ "versionName": "1.2.57",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.57/SilveradoDash-1.2.57.apk",
+ "sha256": "32ee1001368323d2a8473cae8192dd704a308a285c78c022e53a5782e42ee690",
+ "notes": "Touch test button, logs share as a full file, wakes itself when you drive (one new Setup tap), honest call audio messages.",
  "adapterVersion": 2026122313,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.56/libscp-2026122313.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.57/libscp-2026122313.scpu",
  "adapterSha256": "39da62159940dc8d3578e6cd35fd5b271bb96e94bb62eaab113821858e4bbcf0"
 }
