@@ -1,10 +1,10 @@
 {
- "versionCode": 66,
- "versionName": "1.2.61",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.61/SilveradoDash-1.2.61.apk",
- "sha256": "9da67f18d9476998c4e9b01d96919b69935138de9504607bdd364a9efa837a1a",
- "notes": "30fps live video: adapter 2325 fixes the screen handoff so the truck shows the phone-encoded dashboard at full speed; automatic, with instant fallback to safe mode and a manual toggle. Plus touch auto-calibration.",
+ "versionCode": 67,
+ "versionName": "1.2.62",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.62/SilveradoDash-1.2.62.apk",
+ "sha256": "c1889b1f6e9255583cea6b01e00d112fb0c3336ecaea69107ec88411ef7e5762",
+ "notes": "Play phone audio on the truck. Your music/nav voice now streams through the adapter onto the truck's CarPlay audio (the channel the head unit takes over when the dashboard is up, which is why Bluetooth audio went quiet on a drive). On by default; tap 'Allow audio on truck' once to grant recording permission, then it just works. A Sound mode 1/2 button is there if it ever comes through silent, and it turns itself off if the adapter can't do audio. Does not affect video or touch.",
  "adapterVersion": 2026122325,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.61/libscp-2026122325.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.62/libscp-2026122325.scpu",
  "adapterSha256": "9bae5abbfc7272b3156b2dcf55b6279f72086d0001c349dcd0b526a8e3f87a74"
 }
