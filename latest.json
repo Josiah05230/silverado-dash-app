@@ -1,10 +1,10 @@
 {
- "versionCode": 70,
- "versionName": "1.2.65",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.65/SilveradoDash-1.2.65.apk",
- "sha256": "e6a3937bb0f9a430517c07f9b4ac4be29b8072a1d0f3a44359d4d674e1e1adac",
- "notes": "1.2.65: Ink theme polish, notifications panel from the status cluster, Assistant mic (voice stays on the phone), map arrow + widgets kept",
- "adapterVersion": 2026122325,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.65/libscp-2026122325.scpu",
- "adapterSha256": "9bae5abbfc7272b3156b2dcf55b6279f72086d0001c349dcd0b526a8e3f87a74"
+ "versionCode": 71,
+ "versionName": "1.2.66",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.66/SilveradoDash-1.2.66.apk",
+ "sha256": "dba1f34afd1fc1ca8a1b71bfa110cfa5252b8329b02b89a0f55a12b51b08f2a8",
+ "notes": "Phone media audio now plays through the truck (adapter audio fix). Slimmer status screen: one Revert/Resume mode button, adapter-only WiFi view, instant join always on.",
+ "adapterVersion": 2026122426,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.66/libscp-2026122426.scpu",
+ "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
