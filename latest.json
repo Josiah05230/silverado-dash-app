@@ -1,10 +1,10 @@
 {
- "versionCode": 69,
- "versionName": "1.2.64",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.64/SilveradoDash-1.2.64.apk",
- "sha256": "14e6710c2a4d85530a54e72c85ed9325673b5eb45a6755dd45f01afa54641677",
- "notes": "1.2.64: cold-start connection fix - the app no longer gives up during the adapter's boot-time Wi-Fi flap, so it reconnects on its own without a manual tap.",
+ "versionCode": 70,
+ "versionName": "1.2.65",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.65/SilveradoDash-1.2.65.apk",
+ "sha256": "e6a3937bb0f9a430517c07f9b4ac4be29b8072a1d0f3a44359d4d674e1e1adac",
+ "notes": "1.2.65: Ink theme polish, notifications panel from the status cluster, Assistant mic (voice stays on the phone), map arrow + widgets kept",
  "adapterVersion": 2026122325,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.64/libscp-2026122325.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.65/libscp-2026122325.scpu",
  "adapterSha256": "9bae5abbfc7272b3156b2dcf55b6279f72086d0001c349dcd0b526a8e3f87a74"
 }
