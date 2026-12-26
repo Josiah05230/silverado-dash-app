@@ -1,10 +1,10 @@
 {
- "versionCode": 75,
- "versionName": "1.2.70",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.70/SilveradoDash-1.2.70.apk",
- "sha256": "6cb9d66957b59d45efe86124125b59a4e394ca15a046a187789e8bf7c9172f53",
- "notes": "After an app update, Touch for mirrored apps turns itself off (Android does this to every app on update). The Permission removed notice now walks you through turning it back on, including Allow restricted settings when the switch is greyed out.",
+ "versionCode": 76,
+ "versionName": "1.2.71",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.71/SilveradoDash-1.2.71.apk",
+ "sha256": "0f05f02f71ddd1a368054efc159398adef5724c8a4dbc445619b1f54553d86c0",
+ "notes": "Fix: if the truck stops showing the dashboard and goes blank, the phone now re-kicks the video automatically instead of staying frozen. Bigger map buttons and the adaptive Turns panel from before are included.",
  "adapterVersion": 2026122426,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.70/libscp-2026122426.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.71/libscp-2026122426.scpu",
  "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
