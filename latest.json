@@ -1,10 +1,10 @@
 {
- "versionCode": 78,
- "versionName": "1.2.73",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.73/SilveradoDash-1.2.73.apk",
- "sha256": "e9416b8d057fe0b785b358b28eca858465912348b82635a2b6d54c82514aaf56",
- "notes": "Logs live taps/drags and adapter health (CPU, encoder, dropped frames, wifi, restart reason) so the next drive shows the full run-up to any adapter kick",
+ "versionCode": 79,
+ "versionName": "1.2.74",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.74/SilveradoDash-1.2.74.apk",
+ "sha256": "1a56dbe5a1da318bae720e3113f37fd78e7ba4fcad151e8c70a0f68232137b5a",
+ "notes": "Fixes the dashboard dropping back to the truck screen on the second tap: video now warms up before switching to the smooth 30fps mode.",
  "adapterVersion": 2026122426,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.73/libscp-2026122426.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.74/libscp-2026122426.scpu",
  "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
