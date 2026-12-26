@@ -1,10 +1,10 @@
 {
- "versionCode": 76,
- "versionName": "1.2.71",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.71/SilveradoDash-1.2.71.apk",
- "sha256": "0f05f02f71ddd1a368054efc159398adef5724c8a4dbc445619b1f54553d86c0",
- "notes": "Fix: if the truck stops showing the dashboard and goes blank, the phone now re-kicks the video automatically instead of staying frozen. Bigger map buttons and the adaptive Turns panel from before are included.",
+ "versionCode": 77,
+ "versionName": "1.2.72",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.72/SilveradoDash-1.2.72.apk",
+ "sha256": "37e2af8a1ca0af58b89ef5a70f941616792183dab3168c7dc9ede62051da64a5",
+ "notes": "Fix: the adapter no longer gets kicked back to the stock truck screen mid-drive. It now starts video in the efficient H264 mode instead of the heavy mode that was overloading the adapter and dropping its Wi-Fi. Includes the earlier blank-screen auto-recovery.",
  "adapterVersion": 2026122426,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.71/libscp-2026122426.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.72/libscp-2026122426.scpu",
  "adapterSha256": "9fe60bd72d3e0adab5601e2dafe7cd5db8dff81a3c4de6d2457d4a02fa565d87"
 }
