@@ -1,10 +1,10 @@
 {
- "versionCode": 94,
- "versionName": "1.2.89",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.89/SilveradoDash-1.2.89.apk",
- "sha256": "fd8ea8475046386110005df409425f0ede49d5fd8f5942551de755a9948b7eeb",
- "notes": "Search when adding buttons or widgets; the side bar shows what is open and closes panels when you tap elsewhere.",
+ "versionCode": 95,
+ "versionName": "1.2.90",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.90/SilveradoDash-1.2.90.apk",
+ "sha256": "948e75b8fde28d9547a34bedc734cc20a2e911a973c4750c7fec2412744171df",
+ "notes": "Back can no longer leave the truck screen empty; Assistant is a normal bar button you can remove.",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.89/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.90/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
