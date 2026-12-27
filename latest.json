@@ -1,10 +1,10 @@
 {
- "versionCode": 86,
- "versionName": "1.2.81",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.81/SilveradoDash-1.2.81.apk",
- "sha256": "a964379585974b11c92e60cfcbefeeaaff9fc7ec3591db16988a6d8e6d88bb73",
- "notes": "Fixes the screen dropping when smooth video starts. Adapter update included: wait for it to install, then unplug and replug the adapter.",
- "adapterVersion": 2026122704,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.81/libscp-2026122704.scpu",
- "adapterSha256": "24e49e1c1f1e99e91b2b5b9008f328a582c6383d8f08ebce0cac79a9f8c1c4f8"
+ "versionCode": 87,
+ "versionName": "1.2.82",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.82/SilveradoDash-1.2.82.apk",
+ "sha256": "793fd4b6ac3657dc1ed9e87d3e3df95eb56e7cbc75f33b53b62f6648a7b5191f",
+ "notes": "Sound through the truck, phone apps on their own truck screen (one-time Shizuku setup), your bar stays beside them, and a fix for taps dropping the screen.",
+ "adapterVersion": 2026122706,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.82/libscp-2026122706.scpu",
+ "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
