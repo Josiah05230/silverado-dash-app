@@ -1,10 +1,10 @@
 {
- "versionCode": 81,
- "versionName": "1.2.76",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.76/SilveradoDash-1.2.76.apk",
- "sha256": "d63886c7029cf06be617f813b527010d9dcb2d4324f44b1a429cd1a105c037ec",
- "notes": "Fix for the dashboard dropping to the truck screen on the second tap, plus much more detailed logging. Stay connected once, then restart the truck so the adapter update takes effect.",
- "adapterVersion": 2026122601,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.76/libscp-2026122601.scpu",
- "adapterSha256": "4b524638c499f482fd1ba8a60bfacd9465d0dc3c302ba05d3fc948ea9730e9e2"
+ "versionCode": 82,
+ "versionName": "1.2.77",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.77/SilveradoDash-1.2.77.apk",
+ "sha256": "2cad0aac16363f5c806829fbce4c3324bdf86e0610041898e6d19c6552c97b17",
+ "notes": "Wider fix for the screen dropping on a tap, map zooms with your speed, real truck picture on the map. Restart the truck after the adapter update.",
+ "adapterVersion": 2026122701,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.77/libscp-2026122701.scpu",
+ "adapterSha256": "fd1635fa7572dedaeda50ebb22b9baf888cda349f595462870c6cabec8aaee37"
 }
