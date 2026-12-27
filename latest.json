@@ -1,10 +1,10 @@
 {
- "versionCode": 87,
- "versionName": "1.2.82",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.82/SilveradoDash-1.2.82.apk",
- "sha256": "793fd4b6ac3657dc1ed9e87d3e3df95eb56e7cbc75f33b53b62f6648a7b5191f",
- "notes": "Sound through the truck, phone apps on their own truck screen (one-time Shizuku setup), your bar stays beside them, and a fix for taps dropping the screen.",
+ "versionCode": 88,
+ "versionName": "1.2.83",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.83/SilveradoDash-1.2.83.apk",
+ "sha256": "f4bf00b41147ffe3f00465707aa6e7463f8b99cd096c14d9a73870c68d34082e",
+ "notes": "Phone apps and truck sound no longer need Shizuku: pair once inside this app (Setup, Phone apps and sound on the truck).",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.82/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.83/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
