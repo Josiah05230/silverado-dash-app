@@ -1,10 +1,10 @@
 {
- "versionCode": 92,
- "versionName": "1.2.87",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.87/SilveradoDash-1.2.87.apk",
- "sha256": "9eda41bbc479ec0d6f41819b9c6f49a524b949143dbef04059ea6593688bfb3a",
- "notes": "Pairing can show the Enter code button; no more screen-record prompt once paired.",
+ "versionCode": 93,
+ "versionName": "1.2.88",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.88/SilveradoDash-1.2.88.apk",
+ "sha256": "6fa7d65cbfcb80848a06771e2c636aead66509bab668040dfd8ae4e3bc7703a1",
+ "notes": "Copy last 5 minutes of log is a proper button again.",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.87/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.88/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
