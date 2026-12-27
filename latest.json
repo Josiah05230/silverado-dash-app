@@ -1,10 +1,10 @@
 {
- "versionCode": 91,
- "versionName": "1.2.86",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.86/SilveradoDash-1.2.86.apk",
- "sha256": "f6997f9b9a8e4ac878f5440e6d271100fddc196984b478af3645da77b7c9d786",
- "notes": "Truck sound mode is automatic again.",
+ "versionCode": 92,
+ "versionName": "1.2.87",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.87/SilveradoDash-1.2.87.apk",
+ "sha256": "9eda41bbc479ec0d6f41819b9c6f49a524b949143dbef04059ea6593688bfb3a",
+ "notes": "Pairing can show the Enter code button; no more screen-record prompt once paired.",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.86/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.87/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
