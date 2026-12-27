@@ -1,10 +1,10 @@
 {
- "versionCode": 89,
- "versionName": "1.2.84",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.84/SilveradoDash-1.2.84.apk",
- "sha256": "82ccaa88e48a38683951f9f48f66a0fb92ab9d8218584802f9cf545e5b704219",
- "notes": "Screen mirroring no longer turns your phone sideways or gets it stuck.",
+ "versionCode": 90,
+ "versionName": "1.2.85",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.85/SilveradoDash-1.2.85.apk",
+ "sha256": "eaba3e8a1995cb7a74ca652a4f78d8f48c67676354c64316203f2e5f7163f369",
+ "notes": "Much simpler app. Permissions shows only what is missing and tells you where each one stands.",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.84/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.85/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
