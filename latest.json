@@ -1,10 +1,10 @@
 {
- "versionCode": 85,
- "versionName": "1.2.80",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.80/SilveradoDash-1.2.80.apk",
- "sha256": "b8a4d537c5dd4ceedf3a9d7beb8e3e1314d26aa1636b8f1dd8adc65f6ac2d18e",
- "notes": "Fixes the black screen loop: the adapter now waits for the truck's video to settle before smooth video. Adapter update included.",
- "adapterVersion": 2026122703,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.80/libscp-2026122703.scpu",
- "adapterSha256": "ea4dd3b25f577fed9da544ca64027c16076c83ef434895f613cf1eb30b8a6b32"
+ "versionCode": 86,
+ "versionName": "1.2.81",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.81/SilveradoDash-1.2.81.apk",
+ "sha256": "a964379585974b11c92e60cfcbefeeaaff9fc7ec3591db16988a6d8e6d88bb73",
+ "notes": "Fixes the screen dropping when smooth video starts. Adapter update included: wait for it to install, then unplug and replug the adapter.",
+ "adapterVersion": 2026122704,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.81/libscp-2026122704.scpu",
+ "adapterSha256": "24e49e1c1f1e99e91b2b5b9008f328a582c6383d8f08ebce0cac79a9f8c1c4f8"
 }
