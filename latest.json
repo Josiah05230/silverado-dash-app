@@ -1,10 +1,10 @@
 {
- "versionCode": 82,
- "versionName": "1.2.77",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.77/SilveradoDash-1.2.77.apk",
- "sha256": "2cad0aac16363f5c806829fbce4c3324bdf86e0610041898e6d19c6552c97b17",
- "notes": "Wider fix for the screen dropping on a tap, map zooms with your speed, real truck picture on the map. Restart the truck after the adapter update.",
+ "versionCode": 83,
+ "versionName": "1.2.78",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.78/SilveradoDash-1.2.78.apk",
+ "sha256": "01f68b3965ebe678e3e46105ce88a672c1a81f377f36d9a94d6f194e151b5ff6",
+ "notes": "Smooth video starts right away instead of after a minute of lag. App update only.",
  "adapterVersion": 2026122701,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.77/libscp-2026122701.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.78/libscp-2026122701.scpu",
  "adapterSha256": "fd1635fa7572dedaeda50ebb22b9baf888cda349f595462870c6cabec8aaee37"
 }
