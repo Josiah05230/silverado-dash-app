@@ -1,10 +1,10 @@
 {
- "versionCode": 98,
- "versionName": "1.2.93",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.93/SilveradoDash-1.2.93.apk",
- "sha256": "d3e1e0f2d79df3de9ffe18d0d3c48346d2dfbcbc52a61b92632f8939b2b32c44",
- "notes": "Sound keeps playing behind the backup camera; Spotify starts when you get in; better logs.",
+ "versionCode": 99,
+ "versionName": "1.2.94",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.94/SilveradoDash-1.2.94.apk",
+ "sha256": "7584a71fc0d7776603e1964b3d26185048e1ba869fa2c3baa21c64b2c07dfc24",
+ "notes": "Import your Google Maps places; Home and Work on the map; speed limit; truck parking saved by itself; Text ETA; fixed the Saved places crash",
  "adapterVersion": 2026122801,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.93/libscp-2026122801.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.94/libscp-2026122801.scpu",
  "adapterSha256": "bb39f390e84ae74ef38a2a80a671f1047c65dad113793429366e12d6b570180e"
 }
