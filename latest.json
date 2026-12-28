@@ -1,10 +1,10 @@
 {
- "versionCode": 97,
- "versionName": "1.2.92",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.92/SilveradoDash-1.2.92.apk",
- "sha256": "2c4f7f55c9ad94736661cd7e151ec9c64aff17d360186bc9cc7a60bf6438edf7",
- "notes": "Choose 30, 20 or 15 frames a second; the app shows the truck Wi-Fi and its strength.",
- "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.92/libscp-2026122706.scpu",
- "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
+ "versionCode": 98,
+ "versionName": "1.2.93",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.93/SilveradoDash-1.2.93.apk",
+ "sha256": "d3e1e0f2d79df3de9ffe18d0d3c48346d2dfbcbc52a61b92632f8939b2b32c44",
+ "notes": "Sound keeps playing behind the backup camera; Spotify starts when you get in; better logs.",
+ "adapterVersion": 2026122801,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.93/libscp-2026122801.scpu",
+ "adapterSha256": "bb39f390e84ae74ef38a2a80a671f1047c65dad113793429366e12d6b570180e"
 }
