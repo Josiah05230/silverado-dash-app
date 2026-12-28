@@ -1,10 +1,10 @@
 {
- "versionCode": 96,
- "versionName": "1.2.91",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.91/SilveradoDash-1.2.91.apk",
- "sha256": "f7464a231416dce9ef35fcbcb612cf34a32af4f35ed29f3cbb49e4c021c0f183",
- "notes": "Search the app list on the truck; the apps you open there most come first.",
+ "versionCode": 97,
+ "versionName": "1.2.92",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.92/SilveradoDash-1.2.92.apk",
+ "sha256": "2c4f7f55c9ad94736661cd7e151ec9c64aff17d360186bc9cc7a60bf6438edf7",
+ "notes": "Choose 30, 20 or 15 frames a second; the app shows the truck Wi-Fi and its strength.",
  "adapterVersion": 2026122706,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.91/libscp-2026122706.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.92/libscp-2026122706.scpu",
  "adapterSha256": "6f0cdf5b0552bd4215dcad31c7211de05de39f0266161c21a4744e70cb2cf0be"
 }
