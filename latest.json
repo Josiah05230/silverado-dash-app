@@ -1,10 +1,10 @@
 {
- "versionCode": 101,
- "versionName": "1.2.96",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.96/SilveradoDash-1.2.96.apk",
- "sha256": "18a828faa25c5ccc99046ca85c723874af79d9b6fe39ee62443878eb8b697507",
- "notes": "Drive recording keeps GPS with the screen off; fixes a false Wi-Fi warning",
+ "versionCode": 102,
+ "versionName": "1.2.97",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.97/SilveradoDash-1.2.97.apk",
+ "sha256": "f40c8bdc01aa7653f42b73994d58e6e954fe6a324ef2956d32c7d8c9cb04c8a1",
+ "notes": "Mic button takes commands: call or text a name, directions, music. Only real texts pause music. Home buttons no longer dead-end.",
  "adapterVersion": 2026122801,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.96/libscp-2026122801.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.97/libscp-2026122801.scpu",
  "adapterSha256": "bb39f390e84ae74ef38a2a80a671f1047c65dad113793429366e12d6b570180e"
 }
