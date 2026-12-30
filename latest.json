@@ -1,10 +1,10 @@
 {
- "versionCode": 105,
- "versionName": "1.2.100",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.100/SilveradoDash-1.2.100.apk",
- "sha256": "0c8e807eba8492e5c80904a3469eb95764286ee1076ff31a46f1408ceeec78cb",
- "notes": "Map: compass (tap for heading-up), zoom buttons on the right, other route choices, reroutes follow your direction.",
+ "versionCode": 106,
+ "versionName": "1.2.101",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.101/SilveradoDash-1.2.101.apk",
+ "sha256": "ebcc14fea3bbed99296965e78f97ad9472435da29b7ecb23d0168fccf0074a6c",
+ "notes": "While rerouting the old line hides and the card says Finding a new route. Voice search shows your words as you speak.",
  "adapterVersion": 2026122901,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.100/libscp-2026122901.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.101/libscp-2026122901.scpu",
  "adapterSha256": "a7a75c4267323e3393c081bd61e5333efd0a850935b4cbe0a084ce984ea3bbae"
 }
