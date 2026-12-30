@@ -1,10 +1,10 @@
 {
- "versionCode": 109,
- "versionName": "1.2.104",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.104/SilveradoDash-1.2.104.apk",
- "sha256": "d55d33cb1f8ba1ce64d5229a7acb670ad6d3a947b39e1d48aebeab67d003ae6c",
- "notes": "Truck next, previous and play/pause buttons now control your music (includes an adapter update).",
+ "versionCode": 110,
+ "versionName": "1.2.105",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.105/SilveradoDash-1.2.105.apk",
+ "sha256": "337fcfd7a101cd85839dc3013d4fda2332d5e22be8180bf94265ca40e32da145",
+ "notes": "The music card by the map now has your player's shuffle and + buttons.",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.104/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.105/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
