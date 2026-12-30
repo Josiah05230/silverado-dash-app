@@ -1,10 +1,10 @@
 {
- "versionCode": 107,
- "versionName": "1.2.102",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.102/SilveradoDash-1.2.102.apk",
- "sha256": "f4944d8907f205ed6250517340d3d8f5ea8caea03a8f28bfd2ab262c4920d53c",
- "notes": "Map now turns to face the way the truck is heading. Tap the compass for north up.",
+ "versionCode": 108,
+ "versionName": "1.2.103",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.103/SilveradoDash-1.2.103.apk",
+ "sha256": "5a575d8bcba3179d1d82f66e6d6e92be5d521fbb6df58810a33316620197d922",
+ "notes": "Many more speed limits in North Dakota, from state and Cass County road data.",
  "adapterVersion": 2026122901,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.102/libscp-2026122901.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.103/libscp-2026122901.scpu",
  "adapterSha256": "a7a75c4267323e3393c081bd61e5333efd0a850935b4cbe0a084ce984ea3bbae"
 }
