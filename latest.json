@@ -1,10 +1,10 @@
 {
- "versionCode": 103,
- "versionName": "1.2.98",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.98/SilveradoDash-1.2.98.apk",
- "sha256": "a474049a0348c99a78f96e7001b2f034b63d18a904247acf2c60909d30bfc5b4",
- "notes": "Taps in mirrored apps like Discord work again.",
- "adapterVersion": 2026122801,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.98/libscp-2026122801.scpu",
- "adapterSha256": "bb39f390e84ae74ef38a2a80a671f1047c65dad113793429366e12d6b570180e"
+ "versionCode": 104,
+ "versionName": "1.2.99",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.99/SilveradoDash-1.2.99.apk",
+ "sha256": "df3b80bc1d243968523bab7ad3ac68504fa66aca418fbae6a8ee5e86bd1d992e",
+ "notes": "Adapter now lets go of the truck when you have stopped and walked away, so the screen can shut off. Includes an adapter update.",
+ "adapterVersion": 2026122901,
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.99/libscp-2026122901.scpu",
+ "adapterSha256": "a7a75c4267323e3393c081bd61e5333efd0a850935b4cbe0a084ce984ea3bbae"
 }
