@@ -1,10 +1,10 @@
 {
- "versionCode": 111,
- "versionName": "1.2.106",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.106/SilveradoDash-1.2.106.apk",
- "sha256": "b5c0a6f63a07fe054fbb02323737d99678002a153f223c164e4300bc0d04c927",
- "notes": "Map speaker button now switches between all directions, turns only and off. The Google Maps banner is gone while guiding.",
+ "versionCode": 112,
+ "versionName": "1.2.107",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.107/SilveradoDash-1.2.107.apk",
+ "sha256": "1e83c87d4cae48cbd3ce792e0aaf5117a85360a9e64a3e4c67a492150a8ae78c",
+ "notes": "Maps: Google search (finds businesses), Google routes with traffic and the Google map on the truck. Needs a one-time key paste and terms tap on the phone.",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.106/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.107/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
