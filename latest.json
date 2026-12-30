@@ -1,10 +1,10 @@
 {
- "versionCode": 110,
- "versionName": "1.2.105",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.105/SilveradoDash-1.2.105.apk",
- "sha256": "337fcfd7a101cd85839dc3013d4fda2332d5e22be8180bf94265ca40e32da145",
- "notes": "The music card by the map now has your player's shuffle and + buttons.",
+ "versionCode": 111,
+ "versionName": "1.2.106",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.106/SilveradoDash-1.2.106.apk",
+ "sha256": "b5c0a6f63a07fe054fbb02323737d99678002a153f223c164e4300bc0d04c927",
+ "notes": "Map speaker button now switches between all directions, turns only and off. The Google Maps banner is gone while guiding.",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.105/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.106/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
