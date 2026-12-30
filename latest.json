@@ -1,10 +1,10 @@
 {
- "versionCode": 112,
- "versionName": "1.2.107",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.107/SilveradoDash-1.2.107.apk",
- "sha256": "1e83c87d4cae48cbd3ce792e0aaf5117a85360a9e64a3e4c67a492150a8ae78c",
- "notes": "Maps: Google search (finds businesses), Google routes with traffic and the Google map on the truck. Needs a one-time key paste and terms tap on the phone.",
+ "versionCode": 113,
+ "versionName": "1.2.108",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.108/SilveradoDash-1.2.108.apk",
+ "sha256": "bc24fc18fe4286362fd9280b530b59fee6dab616d23f3d7c8118478f76c5bf90",
+ "notes": "While Google Maps on the phone is guiding, the truck map draws a blue line to and past the next turn.",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.107/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.108/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
