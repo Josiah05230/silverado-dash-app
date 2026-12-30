@@ -1,10 +1,10 @@
 {
- "versionCode": 113,
- "versionName": "1.2.108",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.108/SilveradoDash-1.2.108.apk",
- "sha256": "bc24fc18fe4286362fd9280b530b59fee6dab616d23f3d7c8118478f76c5bf90",
- "notes": "While Google Maps on the phone is guiding, the truck map draws a blue line to and past the next turn.",
+ "versionCode": 114,
+ "versionName": "1.2.109",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.109/SilveradoDash-1.2.109.apk",
+ "sha256": "22a3151a10f8b4bc8b74f0d449bff087cf5dc954f797dc37c5b77149220599a9",
+ "notes": "No skip buttons on the music card (shuffle and + beside play/pause, all bigger). Map shows stoplights, stop signs, rail crossings. New map settings button: voice, satellite/terrain, traffic, colors. Speaker button now by the compass.",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.108/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.109/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
