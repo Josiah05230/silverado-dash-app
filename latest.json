@@ -1,10 +1,10 @@
 {
- "versionCode": 115,
- "versionName": "1.2.110",
- "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.110/SilveradoDash-1.2.110.apk",
- "sha256": "c0d761c53609f78f571afbd8ca59478c1d6096fe9e08395ca469d26dcb4a6cbf",
- "notes": "Map, search and speed limits keep working when the adapter Wi-Fi takes over the internet; Google Maps handoff fixed",
+ "versionCode": 116,
+ "versionName": "1.2.111",
+ "url": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.111/SilveradoDash-1.2.111.apk",
+ "sha256": "63ba366901f6c5356fa65d4ee72d77ecc5728f03476bc2273c230deb8c4b2e8d",
+ "notes": "Improved 3D truck model: new six-spoke wheels, baked shading, lighter and faster",
  "adapterVersion": 2026122902,
- "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.110/libscp-2026122902.scpu",
+ "adapterUrl": "https://github.com/Josiah05230/silverado-dash-app/releases/download/v1.2.111/libscp-2026122902.scpu",
  "adapterSha256": "5635b588e1484b5be72ff019fd7e37ac0ed1c7611f518384548832a9fb4d6855"
 }
